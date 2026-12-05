@@ -8,11 +8,9 @@ function App() {
   const [formCurrency, setformCurrency] = useState("usd")
   const [toAmount, settoAmount] = useState(0)
   const [toCurrency, settoCurrency] = useState("inr")
-  const [formstate, setFormstate] = useState(true)
-  const [tostate, setTostate] = useState(true)
+  const [state, setState] = useState(true)
   useEffect(() => {
-    if (formstate) {
-      console.log('in');
+    if (state) {
       fetch(`https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/${formCurrency}.json`)
         .then((res) => res.json())
         .then((res) => {
@@ -23,8 +21,7 @@ function App() {
     }
   }, [formCurrency, formAmount])
   useEffect(() => {
-    if (tostate) {
-      console.log('in');
+    if (!state) {
       fetch(`https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/${toCurrency}.json`)
         .then((res) => res.json())
         .then((res) => {
@@ -36,10 +33,7 @@ function App() {
   }, [toCurrency, toAmount])
   return (
     <>
-      <div className='inline-flex bg-white p-2 text-4xl rounded-2xl mt-16' onClick={() => {
-        setFormstate(true)
-        setTostate(false)
-      }}>
+      <div className='inline-flex bg-white p-2 text-4xl rounded-2xl mt-16' onClick={() => {setState(true)}}>
         <h1 className='bg-yellow-400 p-4 rounded-2xl border-2 border-black'>{formCurrency.toUpperCase()}</h1>
         <input className='bg-yellow-200 p-4 rounded-2xl border-2 border-black ml-3 w-72' type="number"
           onChange={(e) => { setformAmount(e.target.value) }}
@@ -54,18 +48,13 @@ function App() {
       <br />
       <h1 className='inline-block bg-white p-4 text-3xl rounded-2xl my-3'>TO</h1>
       <br />
-      <div className='inline-flex bg-white p-2 text-4xl rounded-2xl' onClick={() => {
-        setFormstate(false)
-        setTostate(true)
-      }}>
+      <div className='inline-flex bg-white p-2 text-4xl rounded-2xl' onClick={() => {setState(false)}}>
         <h1 className='bg-yellow-400 p-4 rounded-2xl border-2 border-black'>{toCurrency.toUpperCase()}</h1>
         <input className='bg-yellow-200 p-4 rounded-2xl border-2 border-black ml-3 w-72' type="number"
           onChange={(e) => { settoAmount(e.target.value) }}
           value={toAmount}
         />
-        <select className='p-4 rounded-2xl bg-sky-300 border-2 border-black ml-3' onChange={(e) => {
-          settoCurrency(e.target.value.toLowerCase())
-        }}>
+        <select className='p-4 rounded-2xl bg-sky-300 border-2 border-black ml-3' onChange={(e) => {settoCurrency(e.target.value.toLowerCase()) }}>
           {
             array.map((e) => <option>{e.toUpperCase()}</option>)
           }
