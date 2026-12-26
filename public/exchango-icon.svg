@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Exchango forest-green icon</title>
+  <desc id="desc">A clean currency exchange mark with forest-green currency coins and exchange arrows, designed for light backgrounds.</desc>
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14532d"/>
+      <stop offset="1" stop-color="#14532d"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14532d"/>
+      <stop offset="1" stop-color="#14532d"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft light-theme tile; remove this rect for a transparent version. -->
+  <rect x="12" y="12" width="488" height="488" rx="112" fill="#F8FAFC"/>
+  <circle cx="256" cy="256" r="218" fill="#F8FAFC"/>
+
+  <!-- Upper exchange arc -->
+  <path d="M105 180a177 177 0 0 1 301-52" fill="none" stroke="#14532d" stroke-width="34" stroke-linecap="round"/>
+  <path d="M389 88l57 12-22 55z" fill="#14532d"/>
+
+  <!-- Lower exchange arc -->
+  <path d="M407 332a177 177 0 0 1-301 52" fill="none" stroke="#14532d" stroke-width="34" stroke-linecap="round"/>
+  <path d="M123 424l-57-12 22-55z" fill="#14532d"/>
+
+  <!-- Currency coins -->
+  <circle cx="190" cy="224" r="91" fill="#14532d"/>
+  <circle cx="322" cy="288" r="91" fill="#14532d"/>
+  <circle cx="190" cy="224" r="77" fill="none" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="3"/>
+  <circle cx="322" cy="288" r="77" fill="none" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="3"/>
+
+  <!-- Currency glyphs -->
+  <path d="M211 177c-9-9-20-13-34-11-17 2-27 13-27 27 0 15 12 23 34 29 22 6 34 14 34 31 0 18-15 31-37 32-17 1-32-5-43-16" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round"/>
+  <path d="M190 151v147" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/>
+  <path d="M347 251c-8-8-18-12-30-12-25 0-43 20-43 49s18 49 43 49c12 0 23-4 31-12M269 275h51M266 298h52" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
