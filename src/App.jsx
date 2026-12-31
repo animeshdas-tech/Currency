@@ -33,7 +33,7 @@ function App() {
   }, [toCurrency, toAmount])
   return (
     <div className='h-full w-full fixed top-0 left-0 flex flex-col overflow-hidden text-left'>
-      <header className=' bg-white w-full px-9 lg:px-40 border-b border-slate-300'>
+      <header className=' bg-white w-full px-9 lg:px-40 border-b border-slate-300 '>
         <div className='flex py-2'>
           <img src="/exchango-icon.svg" alt="logo" className='lg:size-16 size-12' />
           <div className='font-serif font-medium text-green-900 lg:text-5xl md:text-4xl border-black border-l-2 pl-1 text-3xl my-auto'>
@@ -47,8 +47,8 @@ function App() {
           </div>
         </div>
       </header>
-      <div className='overflow-auto'>
-        <div className='px-9 lg:px-40 '>
+      <div className='overflow-auto '>
+        <div className='px-9 lg:px-40 lg:absolute lg:top-1/2 lg:-translate-y-1/2 lg:w-full'>
           <div className='font-serif font-medium text-2xl my-2'>
             Real-Time Currency Exchange & Rate Comparison
           </div>
@@ -60,7 +60,7 @@ function App() {
               <div className='font-medium'>
                 ORDER ROUTER CONFIGURATION
               </div>
-              <div className='flex gap-3 items-center'>
+              <div className='flex gap-3 items-center overflow-x-auto'>
                 <p className='hidden md:inline my-3  font-medium'>QUICK PRESET:</p>
                 <div onClick={(e) => active ? setformAmount(e.target.innerText) : settoAmount(e.target.innerText)} className='flex gap-3 my-3'>
                   <button className='bg-slate-200 focus:bg-green-700 focus:font-medium focus:text-white hover:text-white p-1 hover:bg-green-700 rounded-lg'>100</button>
@@ -181,12 +181,17 @@ function App() {
             </div>
           </div>
         </div>
-        <footer className='bg-white px-9  lg:px-40 py-2 border-t lg:absolute lg:bottom-0 lg:w-full border-slate-300'>
-          <div className='flex justify-between my-2'>
-            <div className='text-2xl font-serif font-medium text-green-900 lg:text-4xl md:text-3xl'>Exchango</div>
-            <div className=''>© 2026 RateFlow Systems</div>
+        <footer className='bg-white px-9  lg:px-40 py-2 border-t  lg:absolute lg:bottom-0 lg:w-full  border-slate-300'>
+          <div className='flex justify-between items-center my-2'>
+            <div className='lg:flex items-center'>
+              <div className='text-2xl font-serif font-medium text-green-900 lg:text-4xl md:text-3xl'>Exchango</div>
+              <div className='hidden lg:inline lg:ml-3'>
+                Institutional precision currency telemetry and global swap execution engine.
+              </div>
+            </div>
+            <div>© 2026 RateFlow Systems</div>
           </div>
-          <div className='my-2'>
+          <div className='my-2 lg:hidden'>
             Institutional precision currency telemetry and global swap execution engine.
           </div>
         </footer>
